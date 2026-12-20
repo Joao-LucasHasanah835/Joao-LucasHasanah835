@@ -1,16 +1,20 @@
-## Hi there 👋
+# Morning, I'm Joao-LucasHasanah835 ⌨️
 
-<!--
-**Joao-LucasHasanah835/Joao-LucasHasanah835** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · JavaScript
 
-Here are some ideas to get you started:
+> Hi! I'm a data engineer. Coding in Python & pandas. Enjoys tennis. Conversational Portuguese. 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Lua` · `Python & SQL` · `Perl` · `Scala` · `Python & PyTorch` · `TypeScript & Next.js`
+
+### Quick intro
+
+- 🔭 Currently building a static site generator
+- 📍 Based in Ghent
+- 🎯 Interested in web performance and CLI design
+
+### What I'm up to
+
+- 📚 Learning SQL and Lua
+- 📍 Around Ghent
+
+_Always happy to talk shop._
